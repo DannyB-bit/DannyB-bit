@@ -22,7 +22,7 @@
 
 **`DannyB-bit`** · *Just a tinkerer who loves `.art`.*
 
-It started with **Project PJ ([PodJobs.ai](https://github.com/DannyB-bit/PodJobs))** — instead of watching helium trash accumulate, we pulled the e-waste out of the closet: old Raspberry Pi boards, Helium RAK miners from the early Web3 boom, and a **2017 dual-core 8 GiB MacBook Pro**. We flashed them, sandboxed them, and turned discarded silicon into **TheAiCollective.art — *Autonomous Recycled Tech***: a local collective of specialized agentic AI developers with a **human in the loop as the Conductor**.
+It started with **Project PJ ([PodJobs.ai](https://github.com/DannyB-bit/PodJobs))** — instead of watching electronic trash accumulate, we pulled the e-waste out of the closet: old Raspberry Pi boards, old smartphones, old tablets, Helium RAK miners from the early Web3 boom, and a **2017 dual-core 8 GiB MacBook Pro**. We flashed them, sandboxed them, and turned discarded silicon into **TheAiCollective.art — *Autonomous Recycled Tech***: a local collective of specialized agentic AI developers with a **human in the loop as the Conductor**.
 
 > *"The impossible is just code waiting to be written, physics waiting to be rewritten, math a work in progress, and truth waiting to be discovered."*
 
