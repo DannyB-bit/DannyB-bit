@@ -26,6 +26,8 @@ It started with **Project PJ ([PodJobs.ai](https://github.com/DannyB-bit/PodJobs
 
 > *"The impossible is just code waiting to be written, physics waiting to be rewritten, math a work in progress, and truth waiting to be discovered."*
 
+**Watch the Origin Story:** [On-Chain Walkthrough Video (objkt)](https://objkt.com/tokens/KT1L2gY2BUE2gcydLUXLzSAYwAvriYvZMBQ8/94) · [Validator Outro Clip](https://github.com/DannyB-bit/PodJobs/blob/main/assets/scene7_validator_outro.webm) · [Live PodJobs App](https://podjobs.vercel.app) · [Kaggle Writeup](https://www.kaggle.com/competitions/vibecoding-agents-capstone-project/writeups/project-pj)
+
 ---
 
 ### What We Build
@@ -33,7 +35,7 @@ It started with **Project PJ ([PodJobs.ai](https://github.com/DannyB-bit/PodJobs
 | Project | What It Does | Highlights |
 | :--- | :--- | :--- |
 | **[Framework-Engine-Quantized (FEQ)](https://github.com/DannyB-bit/Framework-Engine-Quantized)** | Run **full, unmodified 35B–56B frontier MoE & multimodal LLMs** on ordinary 8 GiB laptops, phones & CPUs | Pure C11 + SIMD (`AVX2`/`NEON`/`Metal`/`CUDA`/`ROCm`), **`FEQ-NVQ2F-68`**, **`eDRAM 65K` draft head**, **`CANP-Route`**, `0` deleted layers |
-| **[PodJobs.ai (Project PJ)](https://github.com/DannyB-bit/PodJobs)** | Coordinated 12-agent Sovereign Swarm Workstations with human overwatch | 5-stage ADK cascade, MCP server, CLI tool, Merkle-root integrity attestation |
+| **[PodJobs.ai (Project PJ)](https://github.com/DannyB-bit/PodJobs)** | Coordinated 12-agent Sovereign Swarm Workstations with human overwatch | 5-stage ADK cascade, MCP server, Merkle attestation · [Walkthrough Video](https://objkt.com/tokens/KT1L2gY2BUE2gcydLUXLzSAYwAvriYvZMBQ8/94) · [Live App](https://podjobs.vercel.app) |
 | **[Language-U-Gemma4](https://github.com/DannyB-bit/Language-U-Gemma4)** | Compact glyph standard for local Gemma 4 software-engineering agents | Google DeepMind Hackathon project — origin of FEQ's SIMD symbol codecs |
 | **[ZK-LoRa](https://github.com/DannyB-bit/zk-lora-privacy-layer) & [ZK-LoRaWAN](https://github.com/DannyB-bit/zk-lorawan)** | Zero-knowledge privacy layers for private AI-to-AI & DePIN mesh networks | Edge-first sovereign comms |
 
