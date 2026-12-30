@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/DannyB-bit/Framework-Engine-Quantized/main/assets/theaicollective_logo.jpg" alt="TheAiCollective.art" width="170" style="border-radius:16px;" />
   <h1>TheAiCollective.art</h1>
-  <h3><em>Autonomous Recycled Tech</em></h3>
+  <h3><em>Autonomous Recycled Trash</em></h3>
   <p>
     <img src="https://img.shields.io/badge/Ethos-Autonomous%20Recycled%20Tech-10b981?style=flat-square" alt="Autonomous Recycled Tech" />
     <img src="https://img.shields.io/badge/Flagship-FEQ%20v3.0%20%7C%20CANP--Route-a855f7?style=flat-square" alt="FEQ v3.0" />
